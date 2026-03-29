@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: greenagain
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: bag
+      color: greenagain
+  template:
+    metadata:
+      labels:
+        app: bag
+        color: greenagain
+    spec:
+      containers:
+      - name: gncont
+        image: ecstasy2000/brew:1.0
+        ports:
+        - containerPort: 80
+        envFrom:
+           - configMapRef:
+               name: my-config
+      - name: gncont1
+        image: ecstasy2000/t1
+        ports:
+          - containerPort: 80
+        envFrom:
+            - configMapRef:
+                name: my-config
+

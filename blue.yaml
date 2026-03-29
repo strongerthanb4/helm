@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: blueok
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: bag
+      color: blueagain
+  template:
+    metadata:
+      labels:
+        app: bag
+        color: blueagain
+    spec:
+      containers:
+      - name: ngcont
+        image: ecstasy2000/bistro:1.0
+        ports:
+        - containerPort: 80

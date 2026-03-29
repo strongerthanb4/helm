@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  helmcharttry:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-03-29T17:00:45.4293605+05:30"
+    description: my first chart
+    digest: dee9dd6c73b791fb4679f1079974b2b864c5d74ae79aacdc7494e02b171286b9
+    name: helmcharttry
+    type: application
+    urls:
+    - helmcharttry-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-03-29T17:00:45.4263693+05:30"
